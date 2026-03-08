@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "PropEdge",
+    "slug": "sports-analytics-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#05080F"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.propedge.app"
+    },
+    "android": {
+      "package": "com.propedge.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#05080F"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+
+    "plugins": [
+      "expo-splash-screen"
+    ],
+
+    "jsEngine": "hermes"
+  }
+} 
